@@ -1,0 +1,38 @@
+{
+    "event":
+        {
+            "event": "page view",
+            "data": {
+                "domain": "david-hemmerle.de",
+                "title": "David Hemmerle - Home Stage",
+                "referrer": "https://google.com",
+                "id": "/de/staging/home"
+            },
+            "context": {},
+            "globals": {},
+            "custom": {},
+            "user": {},
+            "nested": [],
+            "consent": {},
+            "id": "1753013735592-jmkolb-1",
+            "trigger": "load",
+            "entity": "page",
+            "action": "view",
+            "timestamp": 1753021027000,
+            "timing": 0.59,
+            "group": "jmkolb",
+            "count": 1,
+            "version": {
+                "source": "3.4.2",
+                "tagging": 0
+            },
+            "source": {
+                "type": "web",
+                "id": "https://david-hemmerle.de/de/staging/home",
+                "previous_id": "https://david-hemmerle.de/admin/editor"
+            }
+        },
+    "headers": {
+        "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/58.0.3029.110 Safari/537.3"
+    }
+}

@@ -1,0 +1,29 @@
+{
+  "client_id": "1753013735592-jmkolb-1",
+  "user_id": "1753013735592-jmkolb-1",
+  "timestamp_micros": 1753013735592000,
+  "non_personalized_ads": false,
+  "events": [
+    {
+      "name": "page_view",
+      "params": {
+        "page_title": "David Hemmerle - Home Stage",
+        "page_location": "https://david-hemmerle.de/de/staging/home",
+        "page_referrer": "https://david-hemmerle.de/admin/editor",
+        "engagement_time_msec": 590,
+        "host_name": "david-hemmerle.de",
+        "page_path": "/de/staging/home",
+        "source_platform": "web",
+        "count": 1
+      }
+    }
+  ],
+  "user_properties": {
+    "user_group": {
+      "value": "jmkolb"
+    },
+    "app_version": {
+      "value": "3.4.2"
+    }
+  }
+}

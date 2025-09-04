@@ -1,0 +1,146 @@
+[
+  {
+    "name": "session_id",
+    "type": "INTEGER",
+    "mode": "NULLABLE",
+    "description": "Unique identifier for the session"
+  },
+  {
+    "name": "event_name",
+    "type": "STRING",
+    "mode": "REQUIRED",
+    "description": "Name of the event"
+  },
+  {
+    "name": "event_id",
+    "type": "STRING",
+    "mode": "REQUIRED",
+    "description": "Unique identifier for the event"
+  },
+  {
+    "name": "event_trigger",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "Trigger type for the event"
+  },
+  {
+    "name": "event_entity",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "Entity associated with the event"
+  },
+  {
+    "name": "event_action",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "Action performed in the event"
+  },
+  {
+    "name": "event_timestamp",
+    "type": "TIMESTAMP",
+    "mode": "REQUIRED",
+    "description": "Timestamp when the event occurred (milliseconds since epoch)"
+  },
+  {
+    "name": "event_timing",
+    "type": "FLOAT",
+    "mode": "NULLABLE",
+    "description": "Timing metrics for the event in seconds"
+  },
+  {
+    "name": "event_group",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "Group identifier for the event"
+  },
+  {
+    "name": "event_count",
+    "type": "INTEGER",
+    "mode": "NULLABLE",
+    "description": "Count of events"
+  },
+  {
+    "name": "domain",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "Domain where the event occurred"
+  },
+  {
+    "name": "page_title",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "Title of the page"
+  },
+  {
+    "name": "page_referrer",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "Referrer URL"
+  },
+  {
+    "name": "page_id",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "Page identifier or path"
+  },
+  {
+    "name": "source_type",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "Type of source (web, app, etc.)"
+  },
+  {
+    "name": "source_id",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "Source identifier (typically URL)"
+  },
+  {
+    "name": "source_previous_id",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "Previous source identifier"
+  },
+  {
+    "name": "version_source",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "Source version"
+  },
+  {
+    "name": "version_tagging",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "Tagging version"
+  },
+  {
+    "name": "user_agent",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "User agent string from the client"
+  },
+  {
+    "name": "device_family",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "Device family parsed from user agent"
+  },
+  {
+    "name": "os_family",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "OS family parsed from user agent"
+  },
+  {
+    "name": "browser_family",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "Browser family parsed from user agent"
+  },
+  {
+    "name": "traffic_channel",
+    "type": "STRING",
+    "mode": "NULLABLE",
+    "description": "The traffic channel of the visit"
+  }
+]
